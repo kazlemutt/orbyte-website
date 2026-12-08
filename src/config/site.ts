@@ -1,0 +1,113 @@
+export const siteConfig = {
+  name: "Orbyte",
+  tagline: "Web Developer & Consultant",
+  description: "Orbyte membantu membangun website yang rapi, fungsional, dan sesuai kebutuhan - dari perencanaan hingga perawatan.",
+  url: "https://orbyte.dev",
+  ogImage: "/og-image.png",
+  whatsappNumber: process.env.NEXT_PUBLIC_ORBYTE_WHATSAPP_NUMBER || "",
+  contactEmail: process.env.NEXT_PUBLIC_ORBYTE_CONTACT_EMAIL || "",
+  navigation: [
+    { label: "Beranda", href: "/" },
+    { label: "Layanan", href: "/#layanan" },
+    { label: "Proses", href: "/#proses" },
+    { label: "Tentang", href: "/#tentang" },
+    { label: "FAQ", href: "/#faq" },
+  ],
+  services: [
+    {
+      id: "website-standar",
+      label: "Paket Website Standar",
+      shortLabel: "Standar",
+      description: "Untuk pelanggan yang membutuhkan website dengan kebutuhan yang relatif jelas dan dapat dimulai dari paket standar.",
+      priceRange: "Rp100.000 - Rp200.000",
+      priceNote: "Harga indikatif, harga final dikonfirmasi berdasarkan detail kebutuhan",
+      ctaLabel: "Pilih Paket",
+      ctaHref: "/pesan?jenis=website-standar",
+    },
+    {
+      id: "custom-website",
+      label: "Custom Website",
+      shortLabel: "Custom",
+      description: "Untuk kebutuhan website yang lebih khusus atau memiliki fitur/struktur yang tidak cocok dengan paket standar.",
+      priceRange: "Harga melalui penawaran",
+      priceNote: "Konsultasikan kebutuhan terlebih dahulu",
+      ctaLabel: "Diskusikan Proyek",
+      ctaHref: "/pesan?jenis=custom-website",
+    },
+    {
+      id: "maintenance",
+      label: "Maintenance",
+      shortLabel: "Maintenance",
+      description: "Untuk pelanggan yang sudah memiliki website dan membutuhkan perawatan atau pembaruan.",
+      priceRange: "Harga melalui konfirmasi",
+      priceNote: "Cakupan perawatan disesuaikan dengan kondisi website",
+      ctaLabel: "Ajukan Maintenance",
+      ctaHref: "/pesan?jenis=maintenance",
+    },
+    {
+      id: "web-consulting",
+      label: "Web Consulting",
+      shortLabel: "Konsultasi",
+      description: "Untuk pelanggan yang membutuhkan arahan, evaluasi, atau diskusi mengenai website dan kebutuhan digital web mereka.",
+      priceRange: "Harga melalui konfirmasi",
+      priceNote: "Biaya dikonfirmasi berdasarkan topik dan durasi",
+      ctaLabel: "Ajukan Konsultasi",
+      ctaHref: "/pesan?jenis=web-consulting",
+    },
+  ],
+  processSteps: [
+    { step: 1, title: "Ceritakan Kebutuhan", description: "Pelanggan mengisi pengajuan melalui formulir yang sesuai layanan." },
+    { step: 2, title: "Pembahasan & Konfirmasi", description: "Orbyte meninjau detail dan mengonfirmasi ruang lingkup serta biaya." },
+    { step: 3, title: "Kesepakatan & Pembayaran Awal", description: "Untuk pekerjaan custom, DP dilakukan setelah penawaran disepakati." },
+    { step: 4, title: "Pengerjaan", description: "Pekerjaan dimulai sesuai kesepakatan." },
+    { step: 5, title: "Penyelesaian", description: "Hasil diserahkan sesuai cakupan dan kesepakatan." },
+  ],
+  about: {
+    title: "Tentang Orbyte",
+    description: "Orbyte adalah Web Developer & Consultant yang membantu individu, personal brand, dan bisnis membangun website yang sesuai kebutuhan. Kami percaya website yang baik lahir dari pemahaman yang dalam tentang tujuan dan konteks bisnis Anda.",
+    approach: [
+      "Memahami kebutuhan melalui diskusi yang mendalam",
+      "Menyusun solusi teknis yang tepat dan realistis",
+      "Membangun website yang fungsional, rapi, dan mudah dikelola",
+      "Membantu perawatan dan konsultasi berkelanjutan",
+    ],
+  },
+  faq: [
+    {
+      question: "Apa perbedaan Paket Website Standar dan Custom Website?",
+      answer: "Paket Website Standar cocok untuk kebutuhan yang relatif standar dengan rentang harga indikatif Rp100.000-Rp200.000. Custom Website untuk kebutuhan khusus yang memerlukan desain dan fitur yang disesuaikan sepenuhnya, dengan harga melalui penawaran setelah diskusi kebutuhan.",
+    },
+    {
+      question: "Bagaimana cara memesan layanan Orbyte?",
+      answer: "Klik tombol pada layanan yang diinginkan, isi formulir pengajuan di halaman /pesan, tinjau ringkasan, lalu kirim ke WhatsApp Orbyte. Orbyte akan meninjau dan mengonfirmasi detail sebelum pesanan disepakati.",
+    },
+    {
+      question: "Apakah harga yang ditampilkan sudah final?",
+      answer: "Harga yang ditampilkan bersifat indikatif (khusus Paket Website Standar: Rp100.000-Rp200.000). Harga final akan dikonfirmasi Orbyte setelah meninjau detail kebutuhan dan ruang lingkup pekerjaan.",
+    },
+    {
+      question: "Apakah kebutuhan website bisa disesuaikan?",
+      answer: "Ya. Pada Paket Website Standar, penyesuaian dapat dibicarakan sesuai ruang lingkup pekerjaan. Pada Custom Website, desain dan fitur sepenuhnya disesuaikan kebutuhan proyek.",
+    },
+    {
+      question: "Bagaimana proses pembayaran untuk website custom?",
+      answer: "Setelah diskusi kebutuhan, Orbyte memberikan penawaran harga. DP hanya dilakukan setelah harga dan ruang lingkup pekerjaan disepakati bersama. Persentase DP akan dikomunikasikan saat penawaran.",
+    },
+    {
+      question: "Apa saja yang termasuk maintenance?",
+      answer: "Cakupan perawatan disesuaikan dengan kondisi dan kebutuhan website Anda. Bisa mencakup pembaruan konten, pemantauan keamanan, backup, pembaruan plugin/CMS, atau perbaikan bug. Detailnya dikonfirmasi saat pengajuan.",
+    },
+    {
+      question: "Apakah konsultasi harus membuat website baru?",
+      answer: "Tidak. Web Consulting bisa untuk evaluasi website existing, perencanaan struktur, pemilihan teknologi, audit performa, atau diskusi arah pengembangan web. Tidak wajib mengarah pada pembuatan website baru.",
+    },
+    {
+      question: "Kapan jadwal konsultasi dianggap terkonfirmasi?",
+      answer: "Tanggal/jam yang dipilih adalah permintaan jadwal. Orbyte akan mengecek ketersediaan dan mengonfirmasi biaya sebelum jadwal dianggap pasti. Bukan sistem booking otomatis.",
+    },
+  ],
+  footer: {
+    description: "Web Developer & Consultant",
+    copyright: `© ${new Date().getFullYear()} Orbyte. Hak cipta dilindungi.`,
+  },
+};

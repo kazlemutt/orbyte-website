@@ -1,0 +1,23 @@
+{
+  "name": "Orbyte - Web Developer & Consultant",
+  "short_name": "Orbyte",
+  "description": "Orbyte membantu membangun website yang rapi, fungsional, dan sesuai kebutuhan - dari perencanaan hingga perawatan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFBFF",
+  "theme_color": "#315CF5",
+  "icons": [
+    {
+      "src": "/brand/orbyte-mark.png",
+      "sizes": "444x452",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/brand/orbyte-mark.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
