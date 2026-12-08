@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Copy-Item *)",
+      "Bash(npm install *)",
+      "Bash(rtk npx *)",
+      "Bash(rtk lint *)",
+      "Bash(rtk read *)",
+      "Bash(npm run *)",
+      "Bash(rtk tsc *)",
+      "Bash(npx tsc *)",
+      "Bash(rtk ls *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s \"http://localhost:3000/pesan?jenis=website-standar\")",
+      "Bash(curl -s \"http://localhost:3000/pesan?jenis=custom-website\")",
+      "Bash(rtk grep *)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(rtk git *)",
+      "Bash(rtk find *)",
+      "Bash(cd *)",
+      "Bash(magick -version)",
+      "Bash(convert -version)",
+      "Bash(powershell -c \"magick -version\")",
+      "Bash(powershell -c \"convert -version\")",
+      "Bash(node scripts/extract-logo.js)",
+      "Bash(node *)",
+      "Bash(npm list *)",
+      "Bash(where magick *)",
+      "Bash(where convert *)",
+      "Bash(pdftoppm -v)",
+      "Bash(xxd)"
+    ]
+  }
+}
